@@ -107,7 +107,8 @@ An intelligent lead qualification system designed to extract customer requiremen
 
 **Tech Stack:** Python, LangGraph, LLMs, Pydantic, Pytest
 
-### ApplyPilot AI — Intelligent Job Application Agent
+### [ApplyPilot AI — Intelligent Job Application Agent](https://github.com/udaybhaskar717/ApplyPilot-AI.git)
+
 
 
 An AI-powered job discovery and application automation system designed to streamline repetitive job search tasks.
@@ -121,7 +122,7 @@ Key capabilities and development objectives:
 
 **Tech Stack:** Python, smolagents, LLMs, Browser Automation
 
-### HRIntel AI — Intelligent HR Workflow Assistant
+### [HRIntel AI — Intelligent HR Workflow Assistant](https://github.com/udaybhaskar717/LeadIntel-AI.git)
 
 
 An AI-powered HR workflow assistant exploring how LLMs and agentic systems can simplify enterprise HR operations.
@@ -135,8 +136,7 @@ Development focus:
 
 **Tech Stack:** Python, LLMs, Agentic AI
 
-### GRR Seafoods — Digital Supply Chain Platform
-**Status:** In Development
+### [GRR Seafoods — Digital Supply Chain Platform]()
 
 A business-driven software platform for managing seafood procurement, suppliers, inventory and distribution.
 
