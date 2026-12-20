@@ -1,72 +1,230 @@
-<!-- Profile Header with background and style -->
 <div align="center">
-  <h1 style="font-size: 36px; color: #ff7f50;">Hi, I'm G R Uday Kumar Reddy 👋</h1>
-  <p style="font-size: 20px; color: #20b2aa;">I'm passionate about Machine Learning, Data Science, Large Language Models (LLMs) and Generative AI </p>
+
+# G R Uday Kumar Reddy
+
+### AI Engineer | Data Scientist II | Agentic AI & LLM Systems
+
+**Flutter Entertainment | Ex-D. E. Shaw | IIT Bombay**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uday-g-r/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/udaybhaskar717)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/GRUDAYKUMARREDDY)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:udaybhaskar717@gmail.com)
+
 </div>
 
-<br/> 
+---
 
+## About Me
 
-## 🚀 <span style="color: #ff6347;">About Me</span>
-I hold a Master’s degree from [IIT Bombay](https://www.iitb.ac.in/) and have over 2.3 years of experience in building and deploying machine learning and deep learning models.I also possess strong practical and theoretical expertise in the development of Large Language Models (LLMs) and Generative AI.
+I am an AI Engineer and Data Scientist with approximately 4 years of professional experience in machine learning, advanced analytics, intelligent automation and AI applications.
 
-As an Analyst at D.E. Shaw India Private Limited, I have contributed significantly to leveraging machine learning and advanced analytics to drive impactful results. My role involved designing and validating predictive models using techniques such as Gradient Boosting, Random Forest, and Deep Neural Networks (DNNs), achieving impressive outcomes, including a 0.43 W/m² RMSE for irradiance prediction. I developed and implemented automated workflows, achieving a 95% reduction in data processing time, and applied advanced imputation techniques like Linear Regression, KNN, and MICE, improving data quality by 20%, which directly enhanced model performance.
+Currently, I work as a Data Scientist II at Flutter Entertainment, focusing on customer intelligence, causal machine learning and data-driven business decision-making.
 
-I also spearheaded the extraction of actionable insights from over 500+ contracts through intelligent document analysis powered by Large Language Models (LLMs), significantly reducing manual review time by 80% and enhancing data accuracy by 45%. Additionally, I focused on building robust data validation frameworks, ensuring reliability and scalability across projects.
+Previously, at D. E. Shaw India, I developed predictive models, automated analytical workflows and built LLM-powered document intelligence solutions.
 
-My work at D.E. Shaw reflects a strong commitment to integrating machine learning and automation into complex workflows, driving both efficiency and accuracy, while collaborating closely with cross-functional teams to achieve measurable business outcomes.
+I hold a Master's degree from IIT Bombay. My engineering interests include agentic AI, multi-agent systems, retrieval-augmented generation (RAG), LLM applications, production ML infrastructure, causal inference and AI system reliability.
+
+I believe in understanding AI systems from first principles, building beyond framework abstractions and developing solutions that deliver measurable business value.
 
 ---
 
-## 💻 <span style="color: #20b2aa;">Skills</span> 
-- **Programming Languages**: Python
-- **Machine Learning**: Supervised, Unsupervised Learning, Time Series Forecasting,
-- **Deep Learning**: CNN, LSTM, ResNet, Transformers,NLP
-- **Tools & Frameworks**: PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib
-- **Database & Tools**: SQL, Docker, Git,Flask
-- **Cloud**: AWS,
----
+## Professional Experience
 
-## 💼🎒 My Portfolio Overview:
-I encourage you to explore my **Machine Learning** and **Deep Learning** projects. The links to the repositories are provided below, along with detailed descriptions at the bottom of this profile.
+### Data Scientist II — Flutter Entertainment
+*April 2025 – Present | Hyderabad, India (joined as a Junior Data Scientist)*
 
-### 📂 Featured Projects:
-- [**Customer Churn Prediction System**](https://github.com/udaybhaskar717/churn-prediction-app)  
-  Developed an end-to-end ML pipeline for customer churn prediction, achieving an **83% ROC-AUC score**, incorporating techniques like SMOTE for imbalanced data handling.
+- Develop machine learning solutions for customer intelligence and business decision-making.
+- Work on causal inference, uplift modeling and customer targeting strategies.
+- Build scalable analytical and machine learning workflows using Python, SQL, PySpark and Databricks.
+- Collaborate with engineering, product and business teams to translate complex problems into actionable solutions.
+- Work with MLflow and Databricks-based ML workflows.
 
-- [**Solar Power Forecasting Tool**](https://github.com/udaybhaskar717/Gandikota_Solar_Power_Forecasting_Tool)  
-  Built and deployed a production-ready forecasting system using SVM, LSTM, and CNN-LSTM models, improving RMSE by **20%** through rigorous validation protocols.
-  
-- [**MUSIFY - Music Composition using AI**](https://github.com/udaybhaskar717/Musify)  
-  Designed an **AI-powered music composition system** using piano notes to generate new musical pieces with minimal human intervention.
-- [**Mango Leaf Disease Classification**](https://github.com/udaybhaskar717/Mango_Leaves_Disease_Detection)  
-  This project utilizes **deep learning techniques**, particularly **Convolutional Neural Networks (CNNs)**, to classify mango leaf diseases into 8 distinct classes. The goal is to improve disease identification and management in mango crops, ultimately boosting agricultural yield.
-- [**Clothing Similarity Search**](https://github.com/udaybhaskar717/clothingsimillairty?tab=readme-ov-file#clothing-similarity-finder)    
-  This project leverages **SentenceTransformer('all-MiniLM-L6-v2')**, a pre-trained model based on the **MiniLM architecture**, to compute dense vector representations of clothing item descriptions. The goal was to build a system that ranks similar clothing items based on text-based descriptions.
-- [**Invoice Automatic Scanning and Text Predictions**](https://github.com/udaybhaskar717/GNR-638)  
-  This project automates the process of invoice reconciliation by detecting and extracting critical information such as **Invoice Number**, **Billing Date**, and **Total Amount** using **YOLOv4** for object detection and **Tesseract OCR** for text recognition.
+### Analyst — D. E. Shaw India
+*July 2023 – February 2025*
 
-  **Business Overview**:  
-  Traditionally, reconciling digital invoices is a manual, time-consuming task. This project aims to automate this process, saving significant time and effort across industries that rely on invoice processing.
-  
-
-### 📄 Explore More:
-- [My GitHub Repositories](https://github.com/udaybhaskar717)
-- [LeetCode Profile](https://leetcode.com/u/GRUDAYKUMARREDDY)
-- [LinkedIn Profile](https://www.linkedin.com/in/uday-g-r/)
-
+- Developed predictive models using gradient boosting, random forests and deep neural networks.
+- Automated analytical workflows, reducing data processing time by 95%.
+- Applied machine learning-based imputation techniques, improving data quality by 20%.
+- Developed LLM-powered document intelligence workflows for extracting information from 500+ contracts.
+- Reduced manual document review time by 80%.
+- Built robust data validation and analytical frameworks.
 
 ---
 
-## 📫 <span style="color: #20b2aa;">How to Reach Me</span>
-- [LinkedIn](https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/uday-g-r/))
+## Technical Expertise
+
+### Programming & Software Engineering
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+Python | SQL | REST APIs | Object-Oriented Programming | Testing | Git | Docker
+
+### Agentic AI & Generative AI
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+LangGraph | LangChain | smolagents | LLMs | RAG | Tool Calling | Structured Outputs | Agent Orchestration | Prompt Engineering | Embeddings | Semantic Search
+
+### Machine Learning & Deep Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![ScikitLearn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+Causal Inference | Uplift Modeling | Predictive Modeling | Time Series Forecasting | NLP | Transformers | Neural Networks | Model Evaluation | Statistical Learning
+
+### Data Engineering & MLOps
+
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+Databricks | PySpark | MLflow | Pandas | NumPy | Experiment Tracking | Data Pipelines | Model Validation | AWS
+
+---
+
+## Featured AI Engineering Projects
+
+### LeadIntel AI — Agentic Lead Qualification System
+**Status:** In Development
+
+An intelligent lead qualification system designed to extract customer requirements from unstructured conversations and evaluate leads against configurable business rules.
+
+- Structured information extraction using LLMs
+- Deterministic lead qualification engine
+- Stateful agent orchestration using LangGraph
+- Business rule validation and automated unit testing
+- Handling incomplete customer information
+
+**Tech Stack:** Python, LangGraph, LLMs, Pydantic, Pytest
+
+### ApplyPilot AI — Intelligent Job Application Agent
+**Status:** Prototype
+
+An AI-powered job discovery and application automation system designed to streamline repetitive job search tasks.
+
+Key capabilities and development objectives:
+
+- Automated job discovery and filtering by role and location
+- Browser-based agent interactions
+- Resume-aware application workflows
+- Application tracking and duplicate prevention
+
+**Tech Stack:** Python, smolagents, LLMs, Browser Automation
+
+### HRIntel AI — Intelligent HR Workflow Assistant
+**Status:** Prototype
+
+An AI-powered HR workflow assistant exploring how LLMs and agentic systems can simplify enterprise HR operations.
+
+Development focus:
+
+- Natural language interactions
+- Structured information extraction
+- Context-aware AI workflows
+- Enterprise workflow orchestration
+
+**Tech Stack:** Python, LLMs, Agentic AI
+
+### GRR Seafoods — Digital Supply Chain Platform
+**Status:** In Development
+
+A business-driven software platform for managing seafood procurement, suppliers, inventory and distribution.
+
+Key capabilities and development objectives:
+
+- Supplier onboarding and approval workflows
+- Purchase requisition and purchase order management
+- Goods receipt management
+- REST API architecture
+- Inventory and cold-chain management
+- Future AI-powered business workflow automation
+
+**Tech Stack:** Python, FastAPI, REST APIs, Pytest
+
+---
+
+## Machine Learning & Deep Learning Projects
+
+| Project | Description |
+|---------|-------------|
+| [Customer Churn Prediction](https://github.com/udaybhaskar717/churn-prediction-app) | End-to-end ML pipeline achieving 83% ROC-AUC |
+| [Solar Power Forecasting](https://github.com/udaybhaskar717/Gandikota_Solar_Power_Forecasting_Tool) | Forecasting using SVM, LSTM and CNN-LSTM models |
+| [MUSIFY](https://github.com/udaybhaskar717/Musify) | AI-powered music composition |
+| [Clothing Similarity Search](https://github.com/udaybhaskar717/clothingsimillairty) | Semantic similarity search using transformer embeddings |
+| [Invoice Intelligence](https://github.com/udaybhaskar717/GNR-638) | Automated document extraction using YOLOv4 and OCR |
+| [Mango Leaf Disease Detection](https://github.com/udaybhaskar717/Mango_Leaves_Disease_Detection) | CNN-based image classification across eight categories |
+
+---
+
+## Currently Building & Learning
+
+- Retrieval systems from first principles
+- Agentic RAG architectures
+- Multi-agent orchestration
+- LLM evaluation and observability
+- Reliable and scalable AI APIs
+- LLM inference and optimization
+- Distributed AI system design
+- Data structures and algorithms
+
+---
+
+## Engineering Principles
+
+- Understand the fundamentals before using abstractions.
+- Build systems that solve meaningful business problems.
+- Measure performance rather than relying on assumptions.
+- Design for reliability, maintainability and scalability.
+- Treat testing and evaluation as core engineering practices.
+- Continuously improve through experimentation.
+
+---
+
+## Education
+
+**Indian Institute of Technology Bombay (IIT Bombay)**
+
+Master of Technology — Energy Systems Engineering | 2021 – 2023
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=udaybhaskar717&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=udaybhaskar717&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+
+</div>
+
+---
+
+## Let's Connect
+
+I am interested in challenging opportunities involving AI Engineering, Agentic AI, LLM Systems and Machine Learning Engineering.
+
+Open to professional collaborations, remote AI engineering opportunities and freelance AI development projects.
+
+- [LinkedIn](https://www.linkedin.com/in/uday-g-r/)
 - [Email](mailto:udaybhaskar717@gmail.com)
+- [LeetCode](https://leetcode.com/u/GRUDAYKUMARREDDY)
 
 ---
 
-## 🎯 <span style="color: #ff6347;">GitHub Stats</span>
-![Your Name's GitHub Stats](https://github-readme-stats.vercel.app/api?username=udaybhaskar717&show_icons=true&hide_title=true&hide=prs&count_private=true&theme=radical)
+<div align="center">
 
-<!-- Show off your languages -->
-### 🏆 Languages I Use
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=udaybhaskar717&langs_count=8&layout=compact&theme=radical)
+**Building intelligent systems. Solving real-world problems. Continuously learning.**
+
+![Profile Views](https://komarev.com/ghpvc/?username=udaybhaskar717&color=blue&style=flat-square)
+
+</div>
