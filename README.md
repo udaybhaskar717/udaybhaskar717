@@ -94,7 +94,7 @@ Databricks | PySpark | MLflow | Pandas | NumPy | Experiment Tracking | Data Pipe
 
 ## Featured AI Engineering Projects
 
-### LeadIntel AI — Agentic Lead Qualification System
+### [LeadIntel AI — Agentic Lead Qualification System](https://github.com/udaybhaskar717/LeadIntel-AI.git)
 
 
 An intelligent lead qualification system designed to extract customer requirements from unstructured conversations and evaluate leads against configurable business rules.
@@ -122,7 +122,7 @@ Key capabilities and development objectives:
 
 **Tech Stack:** Python, smolagents, LLMs, Browser Automation
 
-### [HRIntel AI — Intelligent HR Workflow Assistant](https://github.com/udaybhaskar717/LeadIntel-AI.git)
+### [HRIntel AI — Intelligent HR Workflow Assistant]
 
 
 An AI-powered HR workflow assistant exploring how LLMs and agentic systems can simplify enterprise HR operations.
